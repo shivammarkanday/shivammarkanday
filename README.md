@@ -79,8 +79,6 @@
   <img src="./assets/stats-dark.svg" alt="GitHub stats and top languages, refreshed daily" width="100%"/>
 </picture>
 
-<img src="./profile-3d-contrib/profile-customize.svg" alt="3D contribution calendar" width="100%"/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivammarkanday/shivammarkanday/output/snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shivammarkanday/shivammarkanday/output/snake-light.svg"/>
