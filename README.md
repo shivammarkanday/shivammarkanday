@@ -12,7 +12,6 @@
 
 ```text
 Data Science Intern        IQM                                   now
-  [one line on what you work on]
 
 Vice-Chair                 ACM Student Chapter, Adani University
 Treasurer                  IEEE Student Branch, Adani University
