@@ -26,7 +26,7 @@
   <circle cx="60" cy="38" r="6" fill="#febc2e"/>
   <circle cx="80" cy="38" r="6" fill="#28c840"/>
   <text x="454.0" y="42.5" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#a1a1a6">shivam — -zsh — 100×30</text>
-  <g class="show" style="animation-delay:0.30s"><text class="t" x="46" y="82"><tspan fill="#8e8e93">Last login: Thu Dec 17 13:48:36 on ttys000</tspan></text></g>
+  <g class="show" style="animation-delay:0.30s"><text class="t" x="46" y="82"><tspan fill="#8e8e93">Last login: Thu Dec 17 13:54:53 on ttys000</tspan></text></g>
   <g class="show" style="animation-delay:0.38s"><text class="t" x="46" y="126">shivam@MacBook-Pro ~ % </text></g>
   <clipPath id="c1"><rect x="239.89" y="112" width="0" height="22"><animate attributeName="width" begin="0.68s" dur="0.27s" fill="freeze" calcMode="discrete" values="0.0;8.4;16.9;25.3;33.7;42.1;50.6" keyTimes="0.0000;0.1667;0.3333;0.5000;0.6667;0.8333;1.0000"/></rect></clipPath><text class="t" x="239.89" y="126" clip-path="url(#c1)">whoami</text>
   <g class="show" style="animation-delay:1.15s"><text class="t" x="46" y="148"><tspan fill="#ffffff" font-weight="bold">Shivam Markanday</tspan></text></g>
