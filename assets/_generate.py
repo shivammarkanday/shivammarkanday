@@ -1,14 +1,3 @@
-"""Builds the macOS Terminal-style SVGs for the profile README.
-
-    python3 assets/_generate.py assets
-
-Writes header-{dark,light}.svg, stats-{dark,light}.svg and footer-{dark,light}.svg.
-Live data (last login date, latest commit, stats, languages) is fetched from GitHub
-with $GITHUB_TOKEN, or with `gh auth token` when run locally. Without a token the
-SVGs are still built, with "—" in place of the live numbers.
-
-To change what the terminal says, edit the CONTENT section below.
-"""
 import datetime as dt
 import json
 import os
