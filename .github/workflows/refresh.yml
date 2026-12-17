@@ -1,0 +1,35 @@
+# Rebuilds the Terminal SVGs (header, stats, footer) with live GitHub data:
+# real "Last login" date, latest commit, contribution stats and languages.
+name: 🖥️ refresh terminal
+
+on:
+  schedule:
+    - cron: "30 0 * * *"     # daily, 06:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["assets/_generate.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: generate
+        env:
+          # Add a classic PAT (scopes: repo, read:user) as secret METRICS_TOKEN to count private work too.
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 assets/_generate.py assets
+
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg
+          git commit -m "chore: refresh terminal" || echo "no changes"
+          git push
