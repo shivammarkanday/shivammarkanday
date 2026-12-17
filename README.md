@@ -6,31 +6,6 @@
   <img src="./assets/header-dark.svg" alt="Terminal. whoami: Shivam Markanday. about.txt: B.Tech CSE (AI/ML), final year, Adani University. Data Science Intern at IQM. Highlights: 3 hackathons (won 1, top 20, top 25), ₹2.5 lakh SSIP grant, Vice-Chair ACM Student Chapter, Treasurer IEEE Student Branch. Hobbies: astrophotography, guitar, reading, sketching." width="100%"/>
 </picture>
 
-<details>
-<summary><code>~ % cat experience.log</code></summary>
-<br/>
-
-```text
-Data Science Intern        IQM                                   now
-
-Vice-Chair                 ACM Student Chapter, Adani University
-Treasurer                  IEEE Student Branch, Adani University
-```
-
-</details>
-
-<details>
-<summary><code>~ % cat learning.txt</code></summary>
-<br/>
-
-```text
-cloud      AWS · GCP
-frontend   React and modern frontend workflows
-ml         scikit-learn · pandas · numpy
-```
-
-</details>
-
 <br/>
 
 ## Projects
